@@ -1,0 +1,24 @@
+{
+  "TestX": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-x:access": "Open TestX menu",
+    "test-x:create": "Create TestX related data",
+    "test-x:read": "View TestX related data",
+    "test-x:update": "Update TestX related data",
+    "test-x:delete": "Delete TestX related data"
+  },
+  "settings": {
+    "TestX": {
+      "Enabled": {
+        "title": "TestX Enabled",
+        "description": "TestX Enabled setting"
+      }
+    }
+  }
+}
